@@ -34,7 +34,7 @@ async function main() {
   const unit = await prisma.cabang.upsert({
     where: { id: "UP001" },
     create: {
-      id: "UP0001",
+      id: "UP001",
       name: "PUSAT",
       address: "",
       phone: "",
@@ -46,7 +46,7 @@ async function main() {
     update: {},
   });
 
-  const pass = await bcrypt.hash("sjm2026", 10);
+  const pass = await bcrypt.hash("visit@2026", 10);
   await prisma.user.upsert({
     where: { username: "developer" },
     update: {},
@@ -64,6 +64,7 @@ async function main() {
       updated_at: new Date(),
       roleId: role.id,
       cabangId: unit.id,
+      vector: "[]",
     },
   });
 

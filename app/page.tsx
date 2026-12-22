@@ -56,13 +56,10 @@ export default function Home() {
       <div className="relative z-10 flex min-h-125 w-full max-w-4xl flex-col overflow-hidden rounded-3xl border border-white/70 bg-white/95 shadow-[0_20px_50px_rgba(15,23,42,0.25)] backdrop-blur-sm transition-all duration-300 md:flex-row">
         {/* SISI KIRI: Desain Premium Monokromatik Hijau-Emas */}
         <div className="relative flex min-h-55 w-full flex-col items-center justify-between overflow-hidden bg-slate-900 p-8 text-center md:min-h-130 md:w-5/12">
-          <video
+          <img
             className="absolute inset-0 h-full w-full object-cover"
-            src="/login.mp4"
-            autoPlay
-            muted
-            loop
-            playsInline
+            src="/images/animate.gif"
+            alt=""
             aria-hidden="true"
           />
           <div className="absolute inset-0 bg-slate-950/55" />

@@ -306,7 +306,7 @@ export default function ILayout({ children }: { children: React.ReactNode }) {
             className="custom-scrollbar"
           >
             <Menu
-              theme="dark"
+              // theme="dark"
               mode="inline"
               style={{ borderRight: "none" }}
               items={MenuPermission(
