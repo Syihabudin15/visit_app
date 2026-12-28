@@ -19,7 +19,7 @@ export const reverseGeocode = (latitude: number, longitude: number) => {
       {
         headers: {
           "User-Agent":
-            process.env.NOMINATIM_USER_AGENT || "SJM-Loss/1.0 (attendance)",
+            process.env.NOMINATIM_USER_AGENT || `${process.env.NEXT_PUBLIC_APP_PHOTO || "-"}-Loss/1.0 (attendance)`,
           "Accept-Language": "id",
         },
         signal: AbortSignal.timeout(8000),

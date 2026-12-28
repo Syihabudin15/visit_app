@@ -68,8 +68,8 @@ export const buildAbsenceWatermarkSvg = ({
   );
   const watermarkTitle =
     type === "VISIT"
-      ? "SJM • KUNJUNGAN"
-      : `SJM • ABSEN ${type === "IN" ? "MASUK" : "KELUAR"}`;
+      ? `${process.env.NEXT_PUBLIC_APP_PHOTO || "-"} • KUNJUNGAN`
+      : `${process.env.NEXT_PUBLIC_APP_PHOTO || "-"} • ABSEN ${type === "IN" ? "MASUK" : "KELUAR"}`;
   const lines = [
     ...wrapText(watermarkTitle, maxCharacters),
     ...wrapText(`Nama: ${fullname}`, maxCharacters),
@@ -112,9 +112,9 @@ export const createWatermarkedAbsencePhoto = async (
   });
   const image = watermark.extraHeight
     ? input.extend({
-        bottom: watermark.extraHeight,
-        background: "#061a16",
-      })
+      bottom: watermark.extraHeight,
+      background: "#061a16",
+    })
     : input;
   return image
     .composite([
