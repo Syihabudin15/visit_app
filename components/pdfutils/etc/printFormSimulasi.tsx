@@ -27,19 +27,19 @@ const generateFormSimulasi = (
 ) => {
   const birthdate = applicant?.birthdate
     ? new Date(applicant.birthdate).toLocaleDateString("id-ID", {
-        day: "2-digit",
-        month: "long",
-        year: "numeric",
-      })
+      day: "2-digit",
+      month: "long",
+      year: "numeric",
+    })
     : "";
   const salary =
     applicant?.salary == null
       ? ""
       : new Intl.NumberFormat("id-ID", {
-          style: "currency",
-          currency: "IDR",
-          maximumFractionDigits: 0,
-        }).format(applicant.salary);
+        style: "currency",
+        currency: "IDR",
+        maximumFractionDigits: 0,
+      }).format(applicant.salary);
 
   return `<!doctype html>
 <html lang="id">
@@ -452,7 +452,7 @@ const generateFormSimulasi = (
 
       <footer class="footer">
         <div class="footer-item footer-phone"><strong>Telepon</strong><br />${process.env.NEXT_PUBLIC_APP_COMPANY_PHONE || "-"}</div>
-        <div class="footer-item footer-whatsapp"><strong>Whatsapp</strong><br />${process.env.NEXT_PUBLIC_APP_COMPANY_WHATSAPP || "0813-1329-3991"}</div>
+        <div class="footer-item footer-whatsapp"><strong>Whatsapp</strong><br />${process.env.NEXT_PUBLIC_APP_COMPANY_WHATSAPP || "-"}</div>
         <div class="footer-item footer-email"><strong>Email</strong><br />${process.env.NEXT_PUBLIC_APP_COMPANY_EMAIL || "-"}</div>
         <div class="footer-item footer-website"><strong>Website</strong><br />${process.env.NEXT_PUBLIC_APP_COMPANY_WEBSITE || "-"}</div>
         <div class="footer-item footer-address"><strong>Alamat:</strong> ${process.env.NEXT_PUBLIC_APP_COMPANY_ADDRESS || "-"}</div>
