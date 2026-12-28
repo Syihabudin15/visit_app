@@ -454,7 +454,7 @@ const generateFormSimulasi = (
         <div class="footer-item footer-phone"><strong>Telepon</strong><br />${process.env.NEXT_PUBLIC_APP_COMPANY_PHONE || "-"}</div>
         <div class="footer-item footer-whatsapp"><strong>Whatsapp</strong><br />${process.env.NEXT_PUBLIC_APP_COMPANY_WHATSAPP || "0813-1329-3991"}</div>
         <div class="footer-item footer-email"><strong>Email</strong><br />${process.env.NEXT_PUBLIC_APP_COMPANY_EMAIL || "-"}</div>
-        <div class="footer-item footer-website"><strong>Website</strong><br />www.sjm.biz.id</div>
+        <div class="footer-item footer-website"><strong>Website</strong><br />${process.env.NEXT_PUBLIC_APP_COMPANY_WEBSITE || "-"}</div>
         <div class="footer-item footer-address"><strong>Alamat:</strong> ${process.env.NEXT_PUBLIC_APP_COMPANY_ADDRESS || "-"}</div>
       </footer>
     </main>
